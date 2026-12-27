@@ -2,6 +2,8 @@
 
 # Frostdrift
 
+**[Jetzt im Browser spielen](https://leontschilikin-commits.github.io/frostdrift/)**
+
 Eine 3D-Rallye für den Browser, gebaut mit [three.js](https://threejs.org). Du fährst zwei Runden gegen fünf Gegner, deren Können jede Runde wechselt.
 
 ## Strecken
